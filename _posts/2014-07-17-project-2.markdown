@@ -16,11 +16,8 @@ project-date: 2025 - Present
 client: Ongoing
 category: Project, Design, and Programming Lead
 description: |
-  Jump through hoops (sometimes literally) to deliver packages in a cartoon world full of nonsensical characters in this 2D, momentum-based          platformer.
+  You are the world's most athletic mailboy in a world full of nonsensical cartoon characters. Complete platforming challenges, deliver packages and find secrets in this 2D free-roam platformer. 
 
-  Contributions (Unity Game Engine):  
-  • Utilizing agile workflow to manage team members across all departments  
-  • Designed and engineered the core gameplay/movement system  
-  • Designed all environments and UI in the game, from mechanics to aesthetics  
-  • Implementing various features such as animations and UI, as well as game content using assets and tools made by team members
+  #### Contributions (Unity Game Engine):  
+  Utilizing agile production tools and workflows to manage a team of 9 through interdepartmental development. Successfully met all deliverable deadlines, game showcase requirements, and production standards expected by a Senior Production mentor from Blizzard Entertainment. As lead designer/programmer, engineered core player systems including movement, input, collision, and animation. Designed and assisted with development on data management, UI logic + aesthetics, and other game architecture with assistance from other members, with documentation made for custom tools/systems. Designed, co-concepted, and implemented all levels/environments in the game, with significant communication with the Art department.
 ---
