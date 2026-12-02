@@ -22,7 +22,7 @@ description: |
   Hack & sell your way through this Office-noir RPG set in 1990s Japan.
 
   #### Contributions (Unity Game Engine):
-  Heavily involved in level, system, world, narrative, and user experience design. Assisting in designing economy and item systems, from conceptualization and frameworking to implementation and balancing. Responsible for designing and programming for multiple minigames such as Texas Hold'em and Takoyaki cooking. Also     designed Surveillance/Hacking levels and towers. Narrative script editor and lead writer for NPC characters. Working with proprietary custom tooling such as map editors, dialogue managers, and custom programming languages to implement content and create promotional materials for a physical/digital campaign with over 4k Steam wishlists and 97k YouTube views.
+  Heavily involved in level, system, world, narrative, and user experience design. Assisting with hacking, surveillance, economy, relationship, and item systems, from conceptualization and frameworking to implementation and balancing. Responsible for designing and programming for multiple minigames such as Texas Hold'em and Takoyaki cooking. Narrative script editor and lead writer for NPC characters. Working with proprietary custom tooling such as map editors, dialogue managers, and custom programming languages to implement game content and create promotional materials for a physical/digital campaign with over 4k Steam wishlists and 97k YouTube views.
 
   [Play the game](https://store.steampowered.com/app/3098910/Japanese_Salaryman/)
 ---
